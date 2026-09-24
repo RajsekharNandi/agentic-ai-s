@@ -1,0 +1,21 @@
+{
+    "classification": {
+        "category": "itinerary"
+    },
+    "extracted_request": {
+        "destination": "Dubai",
+        "travelers": 4,
+        "duration": 7,
+        "budget": 500.0
+    },
+    "feasibility": {
+        "screening_status": "over_budget",
+        "supervisor_decision": "not_feasible",
+        "final_tier": "Not Feasible"
+    },
+    "recommendation": "Trip to Dubai\nTravel Tier: Not Feasible\n\nThe requested trip to Dubai for 4 travelers over 7 days is not feasible within the budget of $500.00. Consider increasing the budget or reducing the trip duration.",
+    "followup_conversation": [],
+    "session_information": {
+        "created_at": "2026-09-23T21:56:00.128313"
+    }
+}

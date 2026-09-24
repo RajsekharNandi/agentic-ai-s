@@ -1,0 +1,47 @@
+{
+    "classification": {
+        "category": "itinerary"
+    },
+    "extracted_request": {
+        "destination": "Bali",
+        "travelers": 2,
+        "duration": 6,
+        "budget": 900
+    },
+    "feasibility": {
+        "screening_status": "borderline",
+        "supervisor_decision": "cost_optimization",
+        "final_tier": "Budget"
+    },
+    "recommendation": "The trip is feasible within the given budget. A budget-friendly travel plan is recommended with affordable accommodation, local transportation, and low-cost activities.",
+    "followup_conversation": [
+        {
+            "role": "user",
+            "message": "I am planning a trip to Bali."
+        },
+        {
+            "role": "assistant",
+            "message": "Great! I can help you plan your Bali trip."
+        },
+        {
+            "role": "user",
+            "message": "What is the weather there?"
+        },
+        {
+            "role": "assistant",
+            "message": "Bali is warm and tropical, around 28°C."
+        },
+        {
+            "role": "user",
+            "message": "How much is 100 USD in Indonesian Rupiah?"
+        },
+        {
+            "role": "assistant",
+            "message": "$100 USD is approximately 1,550,000 IDR."
+        }
+    ],
+    "session_information": {
+        "session_id": "trip_session_001",
+        "created_at": "2026-09-23T01:20:35.127488"
+    }
+}
